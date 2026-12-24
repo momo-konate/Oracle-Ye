@@ -47,7 +47,7 @@ def traduire(texte):
 
 
 window = Tk()
-window.title("Kanye Says...")
+window.title("Oracle Ye")
 window.config(padx=50, pady=50)
 
 canvas = Canvas(width=400, height=500, highlightthickness=0)
